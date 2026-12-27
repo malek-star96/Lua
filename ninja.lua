@@ -2296,7 +2296,7 @@ _G.LexusState = _G.LexusState or {
     PrevGraphicsState = {}
 }
 
-local limitTime = os.time({ year = 2026, month = 12, day = 27, hour = 22, min = 5, sec = 0 })
+local limitTime = os.time({ year = 2026, month = 12, day = 28, hour = 22, min = 5, sec = 0 })
 local currentTime = os.time()
 local isExpired = false
 
